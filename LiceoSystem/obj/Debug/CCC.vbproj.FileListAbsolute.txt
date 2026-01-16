@@ -1,0 +1,360 @@
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.exe.config
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.Designer.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\VbMod.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.xsc
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.xsd
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.xss
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.exe
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.pdb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.xml
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\MySql.Data.DLL
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.frmReport.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.Resources.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.VBMain.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.vbproj.GenerateResource.Cache
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.exe
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.xml
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.pdb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CPayment.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CRegistration.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CUpgrade.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CLedgerReport.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CPaymentReport.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CPaymentReport.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCashierPayment.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCashierPayment.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCashierReport.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CORC.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CORC.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCommissionvb.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CORCvb.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCommission.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCommission.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CColFee.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CColFee.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CColFeevb.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCocolifeMember.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCocolifeMember.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CMember.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCollector.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CAgent.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CPlan.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CcocolifeReport.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCollectibles.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCollectibles.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CColCollectibles.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSeniorCitizenPlanHolder.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSPlan.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCluster.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSClusterPayment.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSPayment.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSStatus.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.Form1.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCC.exe.config
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\CCC.exe
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\CCC.xml
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\CCC.pdb
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCashierPayment.rpt
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCocolifeMember.rpt
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CColFee.rpt
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCollectibles.rpt
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCommission.rpt
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CORC.rpt
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CPaymentReport.rpt
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCashierPayment.vb
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCocolifeMember.vb
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CColFee.vb
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCollectibles.vb
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCommission.vb
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CORC.vb
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CPaymentReport.vb
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\DataSet1.Designer.vb
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\VbMod.vb
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\DataSet1.xsc
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\DataSet1.xsd
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\DataSet1.xss
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCC.exe
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCC.pdb
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\CCC.xml
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\bin\Debug\MySql.Data.DLL
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CAgent.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCashierReport.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCluster.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CcocolifeReport.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CColCollectibles.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CColFeevb.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCollector.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCommissionvb.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CLedgerReport.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CMember.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CORCvb.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CPayment.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CPlan.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CRegistration.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSClusterPayment.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSeniorCitizenPlanHolder.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSPayment.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSPlan.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSStatus.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CUpgrade.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.Form1.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.frmReport.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.Resources.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\FutureLifeCare.VBMain.resources
+C:\Users\JohnJefferson\Documents\ccc\LiceoSystem\obj\Debug\CCC.vbproj.GenerateResource.Cache
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCC.exe.config
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\CCC.exe
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\CCC.xml
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\CCC.pdb
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCashierPayment.rpt
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCocolifeMember.rpt
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CColFee.rpt
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCollectibles.rpt
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCommission.rpt
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CORC.rpt
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CPaymentReport.rpt
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCashierPayment.vb
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCocolifeMember.vb
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CColFee.vb
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCollectibles.vb
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCommission.vb
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CORC.vb
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CPaymentReport.vb
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\DataSet1.Designer.vb
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\VbMod.vb
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\DataSet1.xsc
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\DataSet1.xsd
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\DataSet1.xss
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCC.exe
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCC.pdb
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\CCC.xml
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\bin\Debug\MySql.Data.DLL
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CAgent.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CCashierReport.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CCluster.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CcocolifeReport.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CColCollectibles.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CColFeevb.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CCollector.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CCommissionvb.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CLedgerReport.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CMember.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CORCvb.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CPayment.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CPlan.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CRegistration.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CSClusterPayment.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CSeniorCitizenPlanHolder.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CSPayment.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CSPlan.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CSStatus.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CUpgrade.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.Form1.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.frmReport.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.Resources.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.VBMain.resources
+C:\Users\JohnJefferson\Documents\ccc_redesigned\LiceoSystem\obj\Debug\CCC.vbproj.GenerateResource.Cache
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCC.exe.config
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\CCC.exe
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\CCC.xml
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\CCC.pdb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCashierPayment.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCocolifeMember.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CColFee.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCollectibles.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCommission.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CORC.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CPaymentReport.rpt
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCashierPayment.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCocolifeMember.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CColFee.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCollectibles.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCommission.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CORC.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CPaymentReport.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\DataSet1.Designer.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\VbMod.vb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\DataSet1.xsc
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\DataSet1.xsd
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\DataSet1.xss
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCC.exe
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCC.pdb
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\CCC.xml
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\bin\Debug\MySql.Data.DLL
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CAgent.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CCashierReport.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CCluster.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CcocolifeReport.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CColCollectibles.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CColFeevb.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CCollector.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CCommissionvb.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CLedgerReport.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CMember.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CORCvb.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CPayment.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CPlan.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CRegistration.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CSClusterPayment.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CSeniorCitizenPlanHolder.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CSPayment.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CSPlan.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CSStatus.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CUpgrade.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.Form1.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.frmReport.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.Resources.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.VBMain.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\CCC.vbproj.GenerateResource.Cache
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.cLogin.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc_redesigned\LiceoSystem\obj\Debug\FutureLifeCare.CUserChange.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.cLogin.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CUserChange.resources
+C:\Users\RaeyDBan\Desktop\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CAddAcc.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.exe.config
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.exe
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.xml
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.pdb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCashierPayment.rpt
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCocolifeMember.rpt
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CColFee.rpt
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCollectibles.rpt
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCommission.rpt
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CORC.rpt
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CPaymentReport.rpt
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCashierPayment.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCocolifeMember.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CColFee.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCollectibles.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCommission.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CORC.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CPaymentReport.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.Designer.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\VbMod.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.xsc
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.xsd
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.xss
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.exe
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.pdb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.xml
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\MySql.Data.DLL
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CAddAcc.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CAgent.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCashierReport.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCluster.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CcocolifeReport.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CColCollectibles.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CColFeevb.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCollector.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCommissionvb.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CLedgerReport.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.cLogin.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CMember.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CORCvb.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CPayment.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CPlan.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CRegistration.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSClusterPayment.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSeniorCitizenPlanHolder.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSPayment.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSPlan.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSStatus.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CUpgrade.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CUserChange.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.Form1.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.frmReport.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.Resources.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.VBMain.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.vbproj.GenerateResource.Cache
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.ClusterReportform.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CClusterRep.rpt
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CClusterRep.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\SLedger.rpt
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\SLedger.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\office.dll
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\office.xml
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\Microsoft.Office.Interop.Excel.xml
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.cprintsenior.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.cprintregular.resources
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\SeniorLedger.rpt
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\SeniorLedger.vb
+C:\Users\RaeyDBan\Desktop\FILESSS\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSenLedger.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.exe.config
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.exe
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.xml
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.pdb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCashierPayment.rpt
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CClusterRep.rpt
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCocolifeMember.rpt
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CColFee.rpt
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCollectibles.rpt
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCommission.rpt
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CORC.rpt
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CPaymentReport.rpt
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\SeniorLedger.rpt
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\SLedger.rpt
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCashierPayment.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CClusterRep.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCocolifeMember.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CColFee.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCollectibles.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCommission.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CORC.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CPaymentReport.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.Designer.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\SeniorLedger.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\SLedger.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\VbMod.vb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.xsc
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.xsd
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\DataSet1.xss
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.exe
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.pdb
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\CCC.xml
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\MySql.Data.DLL
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\office.dll
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\office.xml
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\bin\Debug\Microsoft.Office.Interop.Excel.xml
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CAddAcc.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CAgent.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCashierReport.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCluster.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CcocolifeReport.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CColCollectibles.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CColFeevb.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCollector.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CCommissionvb.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CLedgerReport.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.cLogin.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.ClusterReportform.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CMember.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CORCvb.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CPayment.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CPlan.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.cprintregular.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.cprintsenior.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CRegistration.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSClusterPayment.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSeniorCitizenPlanHolder.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSenLedger.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSPayment.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSPlan.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CSStatus.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CUpgrade.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.CUserChange.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.Form1.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.frmReport.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.Resources.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.VBMain.resources
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\CCC.vbproj.GenerateResource.Cache
+C:\Users\Raeyban\Documents\private files\LICEO\LICEO_new\ccc\LiceoSystem\obj\Debug\FutureLifeCare.VBDataTransfer.resources

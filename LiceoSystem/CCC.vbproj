@@ -1,0 +1,739 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{50D5A680-8AA4-45DE-BA45-EE058D831374}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>FutureLifeCare.My.MyApplication</StartupObject>
+    <RootNamespace>FutureLifeCare</RootNamespace>
+    <AssemblyName>CCC</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>CCC.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>CCC.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Data.AdoDotNetInterop, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Enterprise.Framework, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=11.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.VSDesigner, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Web, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=11.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c" />
+    <Reference Include="Microsoft.VisualBasic.PowerPacks.Vs, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="MySql.Data, Version=6.1.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\MySql.Data.DLL</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\WINDOWS\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CAddAcc.Designer.vb">
+      <DependentUpon>CAddAcc.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CAddAcc.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CAgent.Designer.vb">
+      <DependentUpon>CAgent.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CAgent.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CCashierPayment.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CCashierPayment.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="CCashierReport.Designer.vb">
+      <DependentUpon>CCashierReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CCashierReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CCluster.Designer.vb">
+      <DependentUpon>CCluster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CCluster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CClusterRep.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CClusterRep.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="CCocolifeMember.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CCocolifeMember.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="CcocolifeReport.Designer.vb">
+      <DependentUpon>CcocolifeReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CcocolifeReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CColCollectibles.Designer.vb">
+      <DependentUpon>CColCollectibles.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CColCollectibles.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CColFee.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CColFee.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="CColFeevb.Designer.vb">
+      <DependentUpon>CColFeevb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CColFeevb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CCollectibles.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CCollectibles.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="CCollector.Designer.vb">
+      <DependentUpon>CCollector.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CCollector.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CCommission.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CCommission.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="CCommissionvb.Designer.vb">
+      <DependentUpon>CCommissionvb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CCommissionvb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CLedgerReport.Designer.vb">
+      <DependentUpon>CLedgerReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CLedgerReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cLogin.Designer.vb">
+      <DependentUpon>cLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cluster.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cluster.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ClusterReportform.Designer.vb">
+      <DependentUpon>ClusterReportform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ClusterReportform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CMember.Designer.vb">
+      <DependentUpon>CMember.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CMember.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CORC.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CORC.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="CORCvb.Designer.vb">
+      <DependentUpon>CORCvb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CORCvb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CPayment.Designer.vb">
+      <DependentUpon>CPayment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CPayment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CPaymentReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CPaymentReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="CPlan.Designer.vb">
+      <DependentUpon>CPlan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CPlan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cprintregular.Designer.vb">
+      <DependentUpon>cprintregular.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cprintregular.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cprintsenior.Designer.vb">
+      <DependentUpon>cprintsenior.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cprintsenior.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CRegistration.Designer.vb">
+      <DependentUpon>CRegistration.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CRegistration.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CSClusterPayment.Designer.vb">
+      <DependentUpon>CSClusterPayment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CSClusterPayment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CSeniorCitizenPlanHolder.Designer.vb">
+      <DependentUpon>CSeniorCitizenPlanHolder.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CSeniorCitizenPlanHolder.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CSenLedger.Designer.vb">
+      <DependentUpon>CSenLedger.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CSenLedger.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CsLedger.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CsLedger.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CSPayment.Designer.vb">
+      <DependentUpon>CSPayment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CSPayment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CSPlan.Designer.vb">
+      <DependentUpon>CSPlan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CSPlan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CSStatus.Designer.vb">
+      <DependentUpon>CSStatus.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CSStatus.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CUpgrade.Designer.vb">
+      <DependentUpon>CUpgrade.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CUpgrade.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CUserChange.Designer.vb">
+      <DependentUpon>CUserChange.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CUserChange.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataSet1.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="DataSet1.vb">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReport.Designer.vb">
+      <DependentUpon>frmReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="SeniorLedger.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SeniorLedger.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="SLedger.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SLedger.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="VBDataTransfer.Designer.vb">
+      <DependentUpon>VBDataTransfer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="VBDataTransfer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VBMain.designer.vb">
+      <DependentUpon>VBMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="VBMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VbMod.vb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CAddAcc.resx">
+      <DependentUpon>CAddAcc.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CAgent.resx">
+      <DependentUpon>CAgent.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CCashierPayment.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CCashierPayment.vb</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CCashierReport.resx">
+      <DependentUpon>CCashierReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CCluster.resx">
+      <DependentUpon>CCluster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CClusterRep.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CClusterRep.vb</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CCocolifeMember.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CCocolifeMember.vb</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CcocolifeReport.resx">
+      <DependentUpon>CcocolifeReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CColCollectibles.resx">
+      <DependentUpon>CColCollectibles.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CColFee.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CColFee.vb</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CColFeevb.resx">
+      <DependentUpon>CColFeevb.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CCollectibles.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CCollectibles.vb</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CCollector.resx">
+      <DependentUpon>CCollector.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CCommission.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CCommission.vb</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CCommissionvb.resx">
+      <DependentUpon>CCommissionvb.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CLedgerReport.resx">
+      <DependentUpon>CLedgerReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cLogin.resx">
+      <DependentUpon>cLogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cluster.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cluster.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ClusterReportform.resx">
+      <DependentUpon>ClusterReportform.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CMember.resx">
+      <DependentUpon>CMember.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CORC.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CORC.vb</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CORCvb.resx">
+      <DependentUpon>CORCvb.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CPayment.resx">
+      <DependentUpon>CPayment.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CPaymentReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CPaymentReport.vb</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CPlan.resx">
+      <DependentUpon>CPlan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cprintregular.resx">
+      <DependentUpon>cprintregular.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cprintsenior.resx">
+      <DependentUpon>cprintsenior.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRegistration.resx">
+      <DependentUpon>CRegistration.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CSClusterPayment.resx">
+      <DependentUpon>CSClusterPayment.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CSeniorCitizenPlanHolder.resx">
+      <DependentUpon>CSeniorCitizenPlanHolder.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CSenLedger.resx">
+      <DependentUpon>CSenLedger.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CsLedger.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CsLedger.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CSPayment.resx">
+      <DependentUpon>CSPayment.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CSPlan.resx">
+      <DependentUpon>CSPlan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CSStatus.resx">
+      <DependentUpon>CSStatus.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CUpgrade.resx">
+      <DependentUpon>CUpgrade.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CUserChange.resx">
+      <DependentUpon>CUserChange.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReport.resx">
+      <DependentUpon>frmReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SeniorLedger.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SeniorLedger.vb</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SLedger.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SLedger.vb</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VBDataTransfer.resx">
+      <DependentUpon>VBDataTransfer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VBMain.resx">
+      <DependentUpon>VBMain.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.vb</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\rsz_1search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iprocrastinate icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iprocrastinate icon_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iprocrastinate icon_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iprocrastinate icon_21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\depositphotos_30800035-Accounting-icon2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user_group.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\128_Teacher-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image_preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\payment_icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reports_98403.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\report-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pentest-report-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\system_preferences.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iprocrastinate icon_22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user_group2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\62.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\128_Teacher-12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image_preview4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\33.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\report-icon3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pentest-report-icon2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\system_preferences1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\liceo logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\liceo logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons-ccc_07.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plan-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mem-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\col-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\agent-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pay-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rep-icom.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sys-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar-date-icon-blank.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons-ccc_11.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sticky.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\unnamed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\c4logo.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
